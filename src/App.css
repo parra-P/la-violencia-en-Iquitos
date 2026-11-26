@@ -115,11 +115,11 @@
   box-shadow: 0 6px 16px rgba(107, 33, 168, 0.3);
 }
 
-/* 3. Hero Section (Morado degradado con blanco) */
+/* 3. Hero Section (Morado degradado con blanco y 2 columnas con imagen) */
 .hero-section {
   background: linear-gradient(145deg, #4c1d95 0%, #6b21a8 50%, #7e22ce 100%);
   color: var(--pure-white);
-  padding: 80px 24px 90px;
+  padding: 60px 24px 80px;
   position: relative;
   overflow: hidden;
 }
@@ -135,10 +135,17 @@
   clip-path: ellipse(55% 100% at 50% 100%);
 }
 
-.hero-content {
-  max-width: 900px;
+.hero-container {
+  max-width: 1200px;
   margin: 0 auto;
-  text-align: center;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.hero-text-col {
+  text-align: left;
 }
 
 .hero-badge {
@@ -149,16 +156,16 @@
   border-radius: var(--radius-full);
   font-size: 14px;
   font-weight: 500;
-  margin-bottom: 24px;
+  margin-bottom: 20px;
   backdrop-filter: blur(5px);
 }
 
 .hero-title {
-  font-size: 44px;
+  font-size: 40px;
   font-weight: 800;
   line-height: 1.2;
   letter-spacing: -0.5px;
-  margin-bottom: 20px;
+  margin-bottom: 18px;
   color: var(--pure-white);
 }
 
@@ -169,29 +176,29 @@
 }
 
 .hero-description {
-  font-size: 18px;
+  font-size: 17px;
   color: #f3e8ff;
-  max-width: 760px;
-  margin: 0 auto 36px;
+  margin-bottom: 28px;
   line-height: 1.6;
 }
 
 .hero-actions {
   display: flex;
   gap: 16px;
-  justify-content: center;
-  margin-bottom: 54px;
+  margin-bottom: 36px;
+  flex-wrap: wrap;
 }
 
 .btn-primary {
   background-color: var(--pure-white);
   color: var(--primary-purple);
-  padding: 14px 28px;
+  padding: 13px 26px;
   border-radius: var(--radius-full);
-  font-size: 16px;
+  font-size: 15px;
   font-weight: 700;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.18);
   transition: all 0.25s ease;
+  display: inline-block;
 }
 
 .btn-primary:hover {
@@ -204,11 +211,12 @@
   background-color: transparent;
   color: var(--pure-white);
   border: 2px solid var(--pure-white);
-  padding: 12px 26px;
+  padding: 11px 24px;
   border-radius: var(--radius-full);
-  font-size: 16px;
+  font-size: 15px;
   font-weight: 600;
   transition: all 0.25s ease;
+  display: inline-block;
 }
 
 .btn-secondary:hover {
@@ -219,31 +227,64 @@
 .hero-stats {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
-  max-width: 800px;
-  margin: 0 auto;
+  gap: 14px;
 }
 
 .stat-card {
   background: rgba(255, 255, 255, 0.12);
   border: 1px solid rgba(255, 255, 255, 0.25);
-  padding: 20px 16px;
+  padding: 14px 12px;
   border-radius: var(--radius-md);
   backdrop-filter: blur(8px);
+  text-align: center;
 }
 
 .stat-num {
   display: block;
-  font-size: 32px;
+  font-size: 26px;
   font-weight: 800;
   color: var(--pure-white);
-  margin-bottom: 4px;
+  margin-bottom: 2px;
 }
 
 .stat-desc {
-  font-size: 13px;
+  font-size: 12px;
   color: #ede9fe;
-  line-height: 1.4;
+  line-height: 1.3;
+}
+
+/* Imagen Hero */
+.hero-image-col {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image-frame {
+  background: rgba(255, 255, 255, 0.12);
+  padding: 12px;
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 16px 36px rgba(46, 16, 101, 0.4);
+  max-width: 480px;
+  width: 100%;
+}
+
+.hero-main-img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 14px;
+  display: block;
+}
+
+.image-caption {
+  margin-top: 10px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 600;
+  color: #f3e8ff;
+  letter-spacing: 0.3px;
 }
 
 /* 4. Estilos Comunes de Secciones */
@@ -263,6 +304,7 @@
 
 .bg-soft > div,
 .bg-soft .section-header,
+.bg-soft .feature-community-card,
 .bg-soft .iquitos-grid,
 .bg-soft .violentometro-box {
   max-width: 1200px;
@@ -273,7 +315,7 @@
 .section-header {
   text-align: center;
   max-width: 720px;
-  margin: 0 auto 48px;
+  margin: 0 auto 40px;
 }
 
 .section-tag {
@@ -302,6 +344,90 @@
   line-height: 1.6;
 }
 
+/* Feature Card con Imagen Comunitaria */
+.feature-community-card {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 32px;
+  background-color: var(--pure-white);
+  border: 1px solid var(--purple-subtle);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  box-shadow: var(--shadow-md);
+  margin-bottom: 40px;
+  align-items: center;
+}
+
+.feature-img-wrapper {
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  box-shadow: 0 4px 16px rgba(107, 33, 168, 0.1);
+}
+
+.feature-img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.feature-community-card:hover .feature-img {
+  transform: scale(1.02);
+}
+
+.feature-text-wrapper {
+  padding: 8px 12px;
+}
+
+.feature-badge {
+  display: inline-block;
+  background-color: var(--purple-soft);
+  color: var(--primary-purple);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  margin-bottom: 12px;
+}
+
+.feature-text-wrapper h3 {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--primary-purple-dark);
+  margin-bottom: 12px;
+  line-height: 1.3;
+}
+
+.feature-text-wrapper p {
+  font-size: 15px;
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+.feature-points {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.point-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--purple-soft);
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--primary-purple-dark);
+}
+
+.point-icon {
+  font-size: 16px;
+}
+
 /* 5. Grid Iquitos */
 .iquitos-grid {
   display: grid;
@@ -313,7 +439,7 @@
   background-color: var(--pure-white);
   border: 1px solid var(--purple-subtle);
   border-radius: var(--radius-md);
-  padding: 32px 24px;
+  padding: 28px 22px;
   box-shadow: var(--shadow-sm);
   transition: all 0.3s ease;
   position: relative;
@@ -337,26 +463,26 @@
 }
 
 .card-icon-bubble {
-  width: 50px;
-  height: 50px;
+  width: 48px;
+  height: 48px;
   border-radius: var(--radius-sm);
   background-color: var(--purple-soft);
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 24px;
-  margin-bottom: 18px;
+  font-size: 22px;
+  margin-bottom: 16px;
 }
 
 .iquitos-card h3 {
-  font-size: 20px;
+  font-size: 19px;
   color: var(--primary-purple);
-  margin-bottom: 12px;
+  margin-bottom: 10px;
   font-weight: 700;
 }
 
 .iquitos-card p {
-  font-size: 15px;
+  font-size: 14px;
   color: var(--text-muted);
   line-height: 1.6;
 }
@@ -581,7 +707,109 @@
   color: var(--primary-purple);
 }
 
-/* 8. Directorio de Ayuda en Iquitos */
+/* 8. Banner Destacado con Imagen de Apoyo CEM */
+.support-banner-card {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 32px;
+  background: linear-gradient(135deg, #faf5ff 0%, #ffffff 100%);
+  border: 2px solid var(--purple-border);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  box-shadow: 0 8px 24px rgba(107, 33, 168, 0.08);
+  margin-bottom: 36px;
+  align-items: center;
+}
+
+.support-banner-img {
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  box-shadow: 0 4px 16px rgba(107, 33, 168, 0.12);
+}
+
+.support-img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.support-banner-card:hover .support-img {
+  transform: scale(1.02);
+}
+
+.support-banner-content {
+  padding: 8px 12px;
+}
+
+.support-tag {
+  display: inline-block;
+  background-color: var(--primary-purple);
+  color: var(--pure-white);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  margin-bottom: 12px;
+}
+
+.support-banner-content h3 {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--primary-purple-dark);
+  margin-bottom: 12px;
+  line-height: 1.3;
+}
+
+.support-banner-content p {
+  font-size: 15px;
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin-bottom: 22px;
+}
+
+.support-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.btn-call-100 {
+  background-color: var(--primary-purple);
+  color: var(--pure-white);
+  padding: 12px 22px;
+  border-radius: var(--radius-full);
+  font-size: 15px;
+  font-weight: 700;
+  box-shadow: 0 4px 14px rgba(107, 33, 168, 0.25);
+  transition: all 0.2s ease;
+  display: inline-block;
+}
+
+.btn-call-100:hover {
+  background-color: var(--primary-purple-hover);
+  transform: translateY(-2px);
+}
+
+.btn-chat-100 {
+  background-color: transparent;
+  color: var(--primary-purple);
+  border: 2px solid var(--primary-purple);
+  padding: 10px 20px;
+  border-radius: var(--radius-full);
+  font-size: 15px;
+  font-weight: 700;
+  transition: all 0.2s ease;
+  display: inline-block;
+}
+
+.btn-chat-100:hover {
+  background-color: var(--purple-soft);
+  transform: translateY(-2px);
+}
+
+/* Directorio de Contactos */
 .contactos-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -829,10 +1057,43 @@
 
 /* 11. Adaptabilidad Móvil y Tablet */
 @media (max-width: 1024px) {
+  .hero-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero-text-col {
+    text-align: center;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
   .hero-title {
     font-size: 34px;
   }
+
+  .hero-main-img {
+    height: 320px;
+  }
   
+  .feature-community-card {
+    grid-template-columns: 1fr;
+  }
+
+  .feature-img {
+    height: 240px;
+  }
+
+  .support-banner-card {
+    grid-template-columns: 1fr;
+  }
+
+  .support-img {
+    height: 240px;
+  }
+
   .iquitos-grid {
     grid-template-columns: 1fr;
   }

@@ -1,4 +1,7 @@
 import { useState } from 'react'
+import heroImg from './assets/hero-iquitos.jpg'
+import apoyoImg from './assets/apoyo-cem.jpg'
+import comunidadImg from './assets/iquitos-comunidad.jpg'
 import './App.css'
 
 function App() {
@@ -153,48 +156,63 @@ function App() {
         </div>
       </header>
 
-      {/* Hero Section */}
+      {/* Hero Section con imagen integrada */}
       <section id="inicio" className="hero-section">
-        <div className="hero-content">
-          <div className="hero-badge">
-            <span>🛡️ Alza la voz por una Amazonía sin violencia</span>
-          </div>
-          <h1 className="hero-title">
-            Juntas y juntos construimos un <span className="highlight-text">Iquitos seguro</span>, justo y libre de miedo
-          </h1>
-          <p className="hero-description">
-            La violencia no es costumbre ni destino. Desde el corazón de Loreto, brindamos información,
-            herramientas de detección temprana y los canales oficiales de ayuda para que ninguna mujer,
-            niña o familia se sienta sola.
-          </p>
-
-          <div className="hero-actions">
-            <a href="#ayuda" className="btn-primary">
-              🚨 Necesito Ayuda Ahora
-            </a>
-            <a href="#violentometro" className="btn-secondary">
-              📊 Medir Señales de Riesgo
-            </a>
-          </div>
-
-          <div className="hero-stats">
-            <div className="stat-card">
-              <span className="stat-num">100</span>
-              <span className="stat-desc">Línea gratuita 24 horas y confidencial</span>
+        <div className="hero-container">
+          <div className="hero-text-col">
+            <div className="hero-badge">
+              <span>🛡️ Alza la voz por una Amazonía sin violencia</span>
             </div>
-            <div className="stat-card">
-              <span className="stat-num">4</span>
-              <span className="stat-desc">Distritos clave (Maynas, Belén, Punchana, San Juan)</span>
+            <h1 className="hero-title">
+              Juntas y juntos construimos un <span className="highlight-text">Iquitos seguro</span>, justo y libre de miedo
+            </h1>
+            <p className="hero-description">
+              La violencia no es costumbre ni destino. Desde el corazón de Loreto, brindamos información,
+              herramientas de detección temprana y los canales oficiales de ayuda para que ninguna mujer,
+              niña o familia se sienta sola.
+            </p>
+
+            <div className="hero-actions">
+              <a href="#ayuda" className="btn-primary">
+                🚨 Necesito Ayuda Ahora
+              </a>
+              <a href="#violentometro" className="btn-secondary">
+                📊 Medir Señales de Riesgo
+              </a>
             </div>
-            <div className="stat-card">
-              <span className="stat-num">100%</span>
-              <span className="stat-desc">Gratuito el apoyo legal y psicológico en el CEM</span>
+
+            <div className="hero-stats">
+              <div className="stat-card">
+                <span className="stat-num">100</span>
+                <span className="stat-desc">Línea gratuita 24h y confidencial</span>
+              </div>
+              <div className="stat-card">
+                <span className="stat-num">4</span>
+                <span className="stat-desc">Distritos clave (Maynas, Belén, Punchana, San Juan)</span>
+              </div>
+              <div className="stat-card">
+                <span className="stat-num">100%</span>
+                <span className="stat-desc">Apoyo gratuito en el CEM</span>
+              </div>
+            </div>
+          </div>
+
+          <div className="hero-image-col">
+            <div className="image-frame">
+              <img 
+                src={heroImg} 
+                alt="Mujeres y jóvenes de Iquitos unidas en solidaridad contra la violencia" 
+                className="hero-main-img"
+              />
+              <div className="image-caption">
+                <span>💜 Las Chicas Poderosas • Por una vida sin violencia en Loreto</span>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Contexto en Iquitos */}
+      {/* Contexto en Iquitos con imagen comunitaria */}
       <section id="iquitos" className="section-container bg-soft">
         <div className="section-header">
           <span className="section-tag">Nuestra Realidad Local</span>
@@ -205,14 +223,43 @@ function App() {
           </p>
         </div>
 
+        {/* Feature visual con imagen de comunidad */}
+        <div className="feature-community-card">
+          <div className="feature-img-wrapper">
+            <img 
+              src={comunidadImg} 
+              alt="Comunidad unida en Iquitos a orillas del río por la paz" 
+              className="feature-img"
+            />
+          </div>
+          <div className="feature-text-wrapper">
+            <span className="feature-badge">Unión Comunitaria</span>
+            <h3>Tejiendo redes de protección en los barrios y caseríos</h3>
+            <p>
+              En la selva amazónica, la solidaridad vecinal es clave. Ante las dificultades de transporte
+              fluvial o lejanía de las autoridades, una comunidad informada y organizada puede alertar,
+              acompañar y salvar vidas frente a cualquier situación de violencia familiar.
+            </p>
+            <div className="feature-points">
+              <div className="point-item">
+                <span className="point-icon">🤝</span>
+                <span>Acompañamiento a víctimas sin juzgar</span>
+              </div>
+              <div className="point-item">
+                <span className="point-icon">📢</span>
+                <span>Denuncia comunitaria y oportuna</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
         <div className="iquitos-grid">
           <div className="iquitos-card">
             <div className="card-icon-bubble">🌊</div>
             <h3>Aislamiento y Conectividad Fluvial</h3>
             <p>
-              En muchas comunidades y caseríos a lo largo de los ríos Amazonas, Nanay e Itaya, 
-              denunciar a tiempo es difícil por la lejanía. Por eso, organizarse en redes comunitarias
-              y vecinales salva vidas.
+              A lo largo de los ríos Amazonas, Nanay e Itaya, denunciar a tiempo es un reto por la distancia.
+              Por eso es fundamental conocer los números de emergencia y no dejar a nadie aislada.
             </p>
           </div>
 
@@ -347,7 +394,7 @@ function App() {
         </div>
       </section>
 
-      {/* Directorio de Ayuda en Iquitos */}
+      {/* Directorio de Ayuda en Iquitos con imagen de orientación y apoyo */}
       <section id="ayuda" className="section-container">
         <div className="section-header">
           <span className="section-tag">Rutas de Atención en Iquitos</span>
@@ -356,6 +403,34 @@ function App() {
             No estás sola. En Iquitos existen instituciones públicas obligadas por ley a brindarte
             protección, orientación y refugio de forma inmediata.
           </p>
+        </div>
+
+        {/* Banner destacado con imagen de apoyo psicológico/legal */}
+        <div className="support-banner-card">
+          <div className="support-banner-img">
+            <img 
+              src={apoyoImg} 
+              alt="Atención y orientación profesional en el Centro de Emergencia Mujer" 
+              className="support-img"
+            />
+          </div>
+          <div className="support-banner-content">
+            <span className="support-tag">Atención Profesional Gratuita</span>
+            <h3>Encuentra un espacio seguro, sin juzgar y totalmente confidencial</h3>
+            <p>
+              Tanto en la <strong>Línea 100</strong> como en los <strong>Centros de Emergencia Mujer (CEM)</strong> 
+              de Maynas, Iquitos, Belén y Punchana, serás recibida por psicólogas, abogadas y trabajadoras
+              sociales capacitadas para acompañarte a cada paso.
+            </p>
+            <div className="support-actions">
+              <a href="tel:100" className="btn-call-100">
+                📞 Llamar gratis a la Línea 100
+              </a>
+              <a href="https://chat100.mimp.gob.pe" target="_blank" rel="noreferrer" className="btn-chat-100">
+                💬 Abrir Chat 100 Virtual
+              </a>
+            </div>
+          </div>
         </div>
 
         <div className="contactos-grid">
