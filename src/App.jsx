@@ -10,10 +10,6 @@ function App() {
   const [yaApoyo, setYaApoyo] = useState(false)
   const [filtroTipo, setFiltroTipo] = useState('todos')
 
-  const handleSalidaRapida = () => {
-    window.location.href = 'https://www.google.com'
-  }
-
   const sumarApoyo = () => {
     if (!yaApoyo) {
       setApoyosCount(prev => prev + 1)
@@ -121,18 +117,6 @@ function App() {
 
   return (
     <div className="app-container">
-      {/* Botón flotante de salida rápida */}
-      <div className="top-banner">
-        <span>Proyecto de Concientización Social • Iquitos, Loreto</span>
-        <button 
-          onClick={handleSalidaRapida} 
-          className="btn-salida-rapida"
-          title="Redirige a Google inmediatamente por seguridad"
-        >
-          ✕ Salida Rápida
-        </button>
-      </div>
-
       {/* Navegación */}
       <header className="navbar">
         <div className="nav-content">

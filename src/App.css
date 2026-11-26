@@ -10,33 +10,6 @@
   color: var(--text-main);
 }
 
-/* 1. Barra superior de seguridad y salida rápida */
-.top-banner {
-  background-color: var(--primary-purple-dark);
-  color: var(--purple-soft);
-  padding: 8px 24px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  font-size: 13px;
-  font-weight: 500;
-}
-
-.btn-salida-rapida {
-  background-color: #ef4444;
-  color: #ffffff;
-  padding: 4px 12px;
-  font-size: 12px;
-  font-weight: 600;
-  border-radius: var(--radius-full);
-  transition: all 0.2s ease;
-}
-
-.btn-salida-rapida:hover {
-  background-color: #dc2626;
-  transform: translateY(-1px);
-}
-
 /* 2. Navbar */
 .navbar {
   position: sticky;
