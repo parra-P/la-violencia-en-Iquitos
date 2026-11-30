@@ -315,16 +315,22 @@ function App() {
             <div key={tipo.id} className="tipo-card">
               <div className="tipo-header">
                 <span className="tipo-icon">{tipo.icono}</span>
-                <h3>{tipo.titulo}</h3>
+                <div>
+                  <span className="tipo-tag-lila">Forma de Violencia</span>
+                  <h3>{tipo.titulo}</h3>
+                </div>
               </div>
               <p className="tipo-desc">{tipo.descripcion}</p>
               <div className="tipo-ejemplos">
-                <h4>Señales comunes:</h4>
-                <ul>
+                <h4>Señales y manifestaciones:</h4>
+                <div className="cuadritos-container">
                   {tipo.ejemplos.map((ej, index) => (
-                    <li key={index}>{ej}</li>
+                    <div key={index} className="cuadrito-alerta">
+                      <span className="cuadrito-icono">💜</span>
+                      <span>{ej}</span>
+                    </div>
                   ))}
-                </ul>
+                </div>
               </div>
             </div>
           ))}

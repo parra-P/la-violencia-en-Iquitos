@@ -494,91 +494,126 @@
 .tipos-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 28px;
+  gap: 24px;
 }
 
+/* Cuadritos con color lila */
 .tipo-card {
-  background-color: var(--pure-white);
-  border: 1px solid var(--purple-subtle);
-  border-radius: var(--radius-md);
-  padding: 28px;
-  box-shadow: var(--shadow-sm);
+  background: linear-gradient(145deg, #faf5ff 0%, #f3e8ff 100%);
+  border: 2px solid #d8b4fe;
+  border-radius: 20px;
+  padding: 26px;
+  box-shadow: 0 6px 18px rgba(168, 85, 247, 0.12);
+  display: flex;
+  flex-direction: column;
   transition: all 0.3s ease;
+  position: relative;
 }
 
 .tipo-card:hover {
-  border-color: var(--accent-purple);
-  box-shadow: var(--shadow-md);
+  transform: translateY(-6px);
+  border-color: #a855f7;
+  box-shadow: 0 12px 28px rgba(168, 85, 247, 0.22);
 }
 
 .tipo-header {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 16px;
   margin-bottom: 14px;
 }
 
+.tipo-tag-lila {
+  display: inline-block;
+  background-color: #e9d5ff;
+  color: #6b21a8;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 2px 10px;
+  border-radius: var(--radius-full);
+  margin-bottom: 4px;
+  border: 1px solid #d8b4fe;
+}
+
 .tipo-icon {
-  font-size: 28px;
-  width: 44px;
-  height: 44px;
-  border-radius: var(--radius-sm);
-  background-color: var(--purple-soft);
+  font-size: 26px;
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: #e9d5ff;
+  border: 1.5px solid #c084fc;
   display: flex;
   align-items: center;
   justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 4px 10px rgba(147, 51, 234, 0.14);
 }
 
 .tipo-card h3 {
-  font-size: 20px;
-  color: var(--primary-purple-dark);
-  font-weight: 700;
+  font-size: 21px;
+  color: #3b0764;
+  font-weight: 800;
+  line-height: 1.2;
 }
 
 .tipo-desc {
   font-size: 15px;
-  color: var(--text-muted);
+  color: #4c3a64;
   line-height: 1.6;
   margin-bottom: 20px;
 }
 
 .tipo-ejemplos {
-  background-color: var(--purple-soft);
-  border-radius: var(--radius-sm);
-  padding: 16px 20px;
+  background-color: rgba(255, 255, 255, 0.85);
+  border: 1.5px solid #e9d5ff;
+  border-radius: 14px;
+  padding: 16px 18px;
+  margin-top: auto;
+  box-shadow: 0 2px 8px rgba(168, 85, 247, 0.05);
 }
 
 .tipo-ejemplos h4 {
-  font-size: 13px;
+  font-size: 12px;
   text-transform: uppercase;
-  color: var(--primary-purple);
-  letter-spacing: 0.5px;
-  margin-bottom: 10px;
-  font-weight: 700;
+  color: #7c3aed;
+  letter-spacing: 0.6px;
+  margin-bottom: 12px;
+  font-weight: 800;
 }
 
-.tipo-ejemplos ul {
-  list-style: none;
-  padding: 0;
-  margin: 0;
+.cuadritos-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
 
-.tipo-ejemplos li {
-  font-size: 14px;
-  color: var(--text-main);
-  margin-bottom: 8px;
-  position: relative;
-  padding-left: 18px;
+.cuadrito-alerta {
+  background-color: #ffffff;
+  border: 1px solid #d8b4fe;
+  border-left: 4px solid #a855f7;
+  border-radius: 8px;
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13.5px;
+  color: #2e1065;
+  font-weight: 500;
+  box-shadow: 0 2px 6px rgba(168, 85, 247, 0.06);
+  transition: all 0.2s ease;
 }
 
-.tipo-ejemplos li::before {
-  content: '•';
-  color: var(--accent-purple);
-  font-weight: bold;
-  font-size: 18px;
-  position: absolute;
-  left: 4px;
-  top: -2px;
+.cuadrito-alerta:hover {
+  transform: translateX(4px);
+  border-color: #9333ea;
+  background-color: #faf5ff;
+}
+
+.cuadrito-icono {
+  font-size: 12px;
+  flex-shrink: 0;
 }
 
 /* 7. Violentómetro Interactivo */
