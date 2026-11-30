@@ -1,21 +1,40 @@
 :root {
+  /* Paleta Rosado con Morado */
   --primary-purple: #6b21a8;
   --primary-purple-hover: #581c87;
   --primary-purple-dark: #3b0764;
   --primary-purple-light: #8b5cf6;
   --accent-purple: #a855f7;
-  --purple-soft: #f5f3ff;
+  
+  --primary-pink: #db2777;
+  --primary-pink-hover: #be185d;
+  --primary-pink-dark: #831843;
+  --pink-vibrant: #ec4899;
+  --pink-light: #f472b6;
+  --pink-soft: #fff5f8;
+  --pink-subtle: #fce7f3;
+  --pink-border: #fbcfe8;
+
+  --purple-soft: #faf5ff;
   --purple-subtle: #ede9fe;
   --purple-border: #d8b4fe;
+
   --pure-white: #ffffff;
-  --white-soft: #fcfaff;
-  --text-main: #1f1235;
-  --text-muted: #574c68;
-  --text-light: #817496;
-  --shadow-sm: 0 2px 8px rgba(107, 33, 168, 0.06);
-  --shadow-md: 0 6px 20px rgba(107, 33, 168, 0.08);
-  --shadow-lg: 0 12px 32px rgba(107, 33, 168, 0.14);
+  --white-soft: #fffbfc;
+  --text-main: #2a113b;
+  --text-muted: #5e466c;
+  --text-light: #886a97;
+
+  --gradient-pink-purple: linear-gradient(135deg, #7c3aed 0%, #c026d3 50%, #ec4899 100%);
+  --gradient-purple-pink: linear-gradient(140deg, #4c1d95 0%, #701a75 50%, #db2777 100%);
+  --gradient-soft-pink-purple: linear-gradient(135deg, #fff5f8 0%, #fdf2f8 50%, #faf5ff 100%);
+
+  --shadow-sm: 0 2px 8px rgba(219, 39, 119, 0.08);
+  --shadow-md: 0 6px 20px rgba(107, 33, 168, 0.1);
+  --shadow-lg: 0 12px 32px rgba(219, 39, 119, 0.16);
+  --shadow-pink: 0 8px 24px rgba(236, 72, 153, 0.25);
   --shadow-purple: 0 8px 24px rgba(107, 33, 168, 0.25);
+  
   --radius-sm: 8px;
   --radius-md: 14px;
   --radius-lg: 22px;
@@ -32,7 +51,7 @@
 html {
   scroll-behavior: smooth;
   font-family: var(--font-family);
-  background-color: var(--pure-white);
+  background-color: var(--white-soft);
   color: var(--text-main);
   line-height: 1.6;
 }
@@ -40,7 +59,7 @@ html {
 body {
   margin: 0;
   padding: 0;
-  background-color: var(--pure-white);
+  background-color: var(--white-soft);
   color: var(--text-main);
   min-height: 100vh;
   -webkit-font-smoothing: antialiased;
