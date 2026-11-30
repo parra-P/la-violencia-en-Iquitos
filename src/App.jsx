@@ -501,6 +501,44 @@ function App() {
         </div>
       </section>
 
+      {/* Frase Motivadora en Color Rosado con Flores de Colores */}
+      <section className="frase-motivadora-section">
+        <div className="frase-motivadora-card">
+          <div className="flores-guirnalda top">
+            <span className="flor-animada" title="Flor rosada">🌸</span>
+            <span className="flor-animada" title="Girasol">🌻</span>
+            <span className="flor-animada" title="Flor roja">🌹</span>
+            <span className="flor-animada" title="Flor amarilla">🌼</span>
+            <span className="flor-animada" title="Tulipán">🌷</span>
+            <span className="flor-animada" title="Flor tropical">🌺</span>
+            <span className="flor-animada" title="Ramillete de flores">💐</span>
+          </div>
+
+          <div className="frase-insignia">
+            <span>🌸 Frase de Esperanza y Valentía 🌸</span>
+          </div>
+
+          <blockquote className="frase-principal">
+            “Tu voz tiene un poder infinito, tu vida es valiosa y tu futuro florece sin miedo.
+            En cada rincón de Iquitos florecemos juntas con amor propio, dignidad y libertad.”
+          </blockquote>
+
+          <p className="frase-autor">
+            💐 <span>Las Chicas Poderosas • Por una vida libre de violencia en nuestra Amazonía</span> 🌺
+          </p>
+
+          <div className="flores-guirnalda bottom">
+            <span className="flor-animada" title="Ramillete de flores">💐</span>
+            <span className="flor-animada" title="Flor tropical">🌺</span>
+            <span className="flor-animada" title="Tulipán">🌷</span>
+            <span className="flor-animada" title="Flor amarilla">🌼</span>
+            <span className="flor-animada" title="Flor roja">🌹</span>
+            <span className="flor-animada" title="Girasol">🌻</span>
+            <span className="flor-animada" title="Flor rosada">🌸</span>
+          </div>
+        </div>
+      </section>
+
       {/* Footer */}
       <footer className="footer">
         <div className="footer-content">
